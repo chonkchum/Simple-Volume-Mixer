@@ -1,0 +1,95 @@
+:root {
+  --bg: #ffffff;
+  --fg: #15141a;
+  --btn-bg: #f0f0f4;
+  --btn-hover: #e0e0e6;
+  --border: #cfcfd8;
+  --accent: #0060df;
+  --error: #c50042;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1b22;
+    --fg: #fbfbfe;
+    --btn-bg: #2b2a33;
+    --btn-hover: #3a3944;
+    --border: #52525e;
+    --accent: #00ddff;
+    --error: #ff848b;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 260px;
+  margin: 0;
+  padding: 14px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.value {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+
+input[type="range"] {
+  width: 100%;
+  margin: 4px 0 12px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.presets {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.presets button {
+  padding: 5px 0;
+  font-size: 12px;
+  background: var(--btn-bg);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.presets button:hover:not(:disabled) {
+  background: var(--btn-hover);
+}
+
+.presets button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.status {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--error);
+}
+
+.status:empty {
+  display: none;
+}

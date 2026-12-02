@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simple Tab Volume</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <label for="volume" class="title">Tab Volume</label>
+      <span id="value" class="value">100%</span>
+    </header>
+
+    <input
+      id="volume"
+      type="range"
+      min="0"
+      max="400"
+      step="5"
+      value="100"
+      aria-label="Tab volume percentage"
+    />
+
+    <div class="presets">
+      <button type="button" data-preset="50">50%</button>
+      <button type="button" data-preset="100">100%</button>
+      <button type="button" data-preset="200">200%</button>
+      <button type="button" data-preset="300">300%</button>
+    </div>
+
+    <p id="status" class="status" role="alert"></p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
