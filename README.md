@@ -1,16 +1,21 @@
 <div align="center">
-<img width="128" height="128" alt="icon" src="https://github.com/user-attachments/assets/b8983460-0edd-435f-ae4d-ac52320c664d" />
-<br>
-<br>
+  <img width="128" height="128" alt="icon" src="https://github.com/user-attachments/assets/b8983460-0edd-435f-ae4d-ac52320c664d" />
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/chonkchum)
+  # Simple Volume Mixer
 
+  A lightweight, open-source Firefox extension to control and boost audio volume per tab. Built with vanilla JavaScript and the Web Audio API — no dependencies, no trackers, and no background scripts.
 
-# Simple Volume Mixer
-
-A lightweight, open-source Firefox extension to control and boost audio volume per tab. Built with vanilla JavaScript and the Web Audio API - no dependencies, no trackers, and no background scripts.
-
+  <p>
+    <a href="https://addons.mozilla.org/en-US/firefox/addon/simple-volume-mixer/">
+      <img src="https://img.shields.io/amo/v/simple-volume-mixer?style=for-the-badge&label=Get%20for%20Firefox&logo=firefox-browser&logoColor=white&color=ff6a00" alt="Get for Firefox" height="36" />
+    </a>
+    &nbsp;
+    <a href="https://ko-fi.com/chonkchum">
+      <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support on Ko-fi" height="36" />
+    </a>
+  </p>
 </div>
+
 
 ## Features
 
@@ -24,7 +29,7 @@ A lightweight, open-source Firefox extension to control and boost audio volume p
 
 ### Firefox Add-ons
 
-*(Link coming soon)*
+Install directly from [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/simple-volume-mixer/).
 
 ### Manual Install
 
